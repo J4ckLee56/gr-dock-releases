@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>GR Dock</title><language>ko</language><sparkle:bundleIdentifier>local.grdock.mac</sparkle:bundleIdentifier><item><title>GR Dock 정식 출시 · Apple 공증</title><pubDate>Mon, 28 Dec 2026 12:56:20 GMT</pubDate><sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">GR III·IIIx·IV의 사진과 동영상을 무선, USB 또는 SD 카드로 열어 보세요. 촬영일, 화상 컨트롤, 크롭별로 모아 보고 필요한 원본만 가져올 수 있습니다. 이번 배포판은 Developer ID로 서명하고 Apple 공증을 받았습니다. 기존 1.0.0 사용자는 GR Dock 메뉴에서 ‘업데이트 확인…’을 눌러 빌드 2를 설치할 수 있습니다.</description><enclosure url="https://github.com/J4ckLee56/gr-dock-releases/releases/download/v1.0.0/GR-Dock-1.0.0-macOS.zip" length="15482418" type="application/octet-stream" sparkle:edSignature="eiNyHuHEe9o2W1AjBplm7y69hZUaYJdFFg81zPlK5t1jIEfWMl+NDvkXqapxJfWXodNx+ba4EiBCDs+UTNTFCQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: vBx2deodc2oUh8NUJCQlpMcji+bgOF6MLBk0Mv+ljmc0k8MUxk2/9f51FKslKNHEDGw7r0Da1QG/iYdBHRitAA==
-length: 1537
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>GR Dock</title><language>ko</language><sparkle:bundleIdentifier>local.grdock.mac</sparkle:bundleIdentifier><item><title>무선 자동 연결 개선과 4개 언어 지원</title><pubDate>Mon, 28 Dec 2026 14:29:56 GMT</pubDate><sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.0.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text" xml:lang="ko">• 카메라 Wi-Fi 자동 연결에서 위치 권한을 기다리며 멈추던 문제를 수정했습니다.
+• USB와 SD 카드 연결 화면을 통일하고 GR IV 등록 절차를 간소화했습니다.
+• 홈 왼쪽 아래에서 업데이트 내역을 확인하고 설치할 수 있습니다.
+• 홈 오른쪽 아래의 국기를 눌러 한국어, 영어, 일본어, 중국어 간체를 선택할 수 있습니다.</description><description sparkle:format="plain-text" xml:lang="en">• Fixed a stall while waiting for location access during automatic camera Wi-Fi connection.
+• Unified USB and SD card screens and simplified GR IV pairing.
+• Click the version on Home to review and install updates.
+• Use the flag on Home to switch between Korean, English, Japanese and Simplified Chinese.</description><description sparkle:format="plain-text" xml:lang="ja">• カメラのWi-Fiに自動接続する際、位置情報の許可待ちで止まる問題を修正しました。
+• USBとSDカードの接続画面を統一し、GR IVの登録手順を簡略化しました。
+• ホーム左下から更新内容を確認してインストールできます。
+• ホーム右下の国旗から韓国語、英語、日本語、中国語（簡体字）を選べます。</description><description sparkle:format="plain-text" xml:lang="zh-Hans">• 修复自动连接相机 Wi-Fi 时等待定位权限导致的卡顿。
+• 统一 USB 和 SD 卡连接界面，简化 GR IV 配对流程。
+• 点按主页左下角的版本号可查看并安装更新。
+• 点按主页右下角的国旗可切换韩语、英语、日语和简体中文。</description><enclosure url="https://github.com/J4ckLee56/gr-dock-releases/releases/download/v1.0.1/GR-Dock-1.0.1-macOS.zip" length="15584800" type="application/octet-stream" sparkle:edSignature="ELA3MLbIjoTvFSDpznqoE0JzMV0b+LARZDG6ayrdxh4vgr61U1fEoX8bof794bmsh+Wnb7SxaIl4bfBItaWDDg=="></enclosure></item><item><title>GR Dock 정식 출시 · Apple 공증</title><pubDate>Mon, 28 Dec 2026 12:56:20 GMT</pubDate><sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">GR III·IIIx·IV의 사진과 동영상을 무선, USB 또는 SD 카드로 열어 보세요. 촬영일, 화상 컨트롤, 크롭별로 모아 보고 필요한 원본만 가져올 수 있습니다. 이번 배포판은 Developer ID로 서명하고 Apple 공증을 받았습니다. 기존 1.0.0 사용자는 GR Dock 메뉴에서 ‘업데이트 확인…’을 눌러 빌드 2를 설치할 수 있습니다.</description><enclosure url="https://github.com/J4ckLee56/gr-dock-releases/releases/download/v1.0.0/GR-Dock-1.0.0-macOS.zip" length="15482418" type="application/octet-stream" sparkle:edSignature="eiNyHuHEe9o2W1AjBplm7y69hZUaYJdFFg81zPlK5t1jIEfWMl+NDvkXqapxJfWXodNx+ba4EiBCDs+UTNTFCQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: 4/AzKUorv3Hfsco0iHkIfE0DlIFf9vhuD7ru2rNz9HGpXMTzBunKqu1gfwuN2/T6HbUTJ90B8X28gbLXhqGGDw==
+length: 3831
 -->
