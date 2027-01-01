@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>GR Dock</title><language>ko</language><sparkle:bundleIdentifier>local.grdock.mac</sparkle:bundleIdentifier><item><title>무선 자동 연결 개선과 4개 언어 지원</title><pubDate>Mon, 28 Dec 2026 14:29:56 GMT</pubDate><sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.0.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text" xml:lang="ko">• 카메라 Wi-Fi 자동 연결에서 위치 권한을 기다리며 멈추던 문제를 수정했습니다.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>GR Dock</title><language>ko</language><sparkle:bundleIdentifier>local.grdock.mac</sparkle:bundleIdentifier><item><title>유선 연결 중 카메라 Wi-Fi 통신 개선과 자동 연결 종료</title><pubDate>Fri, 01 Jan 2027 03:07:17 GMT</pubDate><sparkle:version>4</sparkle:version><sparkle:shortVersionString>1.0.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text" xml:lang="ko">• 유선 공유기와 카메라가 같은 IP 주소를 써도 GR Dock은 카메라 요청을 Wi-Fi로 보냅니다. 공유기와 NAS 설정은 그대로 유지합니다.
+• GR IV 최초 등록 시 관리자 승인 전에 카메라를 찾고 선택합니다.
+• GR IV 무선 보관함에서 ‘전체’를 선택하면 SD카드와 내장메모리를 함께 볼 수 있습니다.
+• 자동 새로고침을 ‘자동 연결 종료’로 바꿨습니다. 마지막 조작 후 5~30분 사이에서 5분 단위로 대기 시간을 정할 수 있습니다. 앱을 다시 열어도 설정이 유지됩니다.
+• ‘카메라 순서’를 없애고 촬영일 최신순을 기본으로 바꿨습니다. 목록의 추가 메뉴를 없애고 ‘사진 정보’ 옆에 현재 사진만 새로고침하는 버튼을 넣었습니다.
+• 사진을 확대하면 상단 버튼이 눌리지 않던 문제를 수정했습니다.
+• 홈 화면에 한복과 태극기를 곁들인 2027년 새해 인사를 담았습니다.</description><description sparkle:format="plain-text" xml:lang="en">• GR Dock sends camera requests over Wi-Fi even when an Ethernet router shares the camera’s IP address. Router and NAS settings stay unchanged.
+• When pairing a GR IV for the first time, find and select the camera before approving the assistant on your Mac.
+• Choose All in the wireless GR IV library to see the SD card and internal memory together.
+• Auto disconnect replaces auto refresh. Set an idle time of 5 to 30 minutes in 5-minute steps. Your choice persists across launches.
+• Newest captures now appear first. Camera order and the extra library menu are gone. Refresh just the current photo’s metadata beside Photo info.
+• Fixed unresponsive toolbar buttons when zoomed in.
+• Home now features a 2027 New Year greeting with a hanbok and the Korean flag.</description><description sparkle:format="plain-text" xml:lang="ja">• 有線ルーターとカメラのIPアドレスが同じ場合も、カメラへの通信にWi-Fiを使います。ルーターやNASの設定は変更しません。
+• GR IVの初回登録では、管理者の承認前にカメラを検索して選択します。
+• GR IVの無線接続時に「すべて」を選ぶと、SDカードと内蔵メモリーをまとめて表示できます。
+• 自動更新を「自動切断」に変更しました。操作がない場合の待ち時間を5〜30分の範囲で5分刻みに設定できます。再起動後も設定を保持します。
+• 標準の並び順を撮影日時の新しい順に変更しました。カメラ順と一覧の追加メニューを廃止し、写真情報の横のボタンで現在の写真の情報だけを再取得できます。
+• 写真を拡大すると上部のボタンを押せない問題を修正しました。
+• ホームに韓服と韓国国旗を添えた2027年の新年の挨拶を追加しました。</description><description sparkle:format="plain-text" xml:lang="zh-Hans">• 即使有线路由器与相机使用相同的 IP 地址，GR Dock 也会通过 Wi-Fi 向相机发送请求，无需更改路由器或 NAS 设置。
+• 首次注册 GR IV 时，先搜索并选择相机，再授权运行助手。
+• 通过 Wi-Fi 连接 GR IV 时，选择“全部”即可同时查看 SD 卡和内置存储。
+• “自动断开”取代了自动刷新。可按 5 分钟的间隔设置 5 至 30 分钟的空闲时间，重新启动后保留设置。
+• 默认按拍摄时间从新到旧排列。移除了相机顺序和列表中的更多菜单，点击照片信息旁的刷新按钮即可重新读取当前照片的信息。
+• 修复了放大照片后无法点击顶部按钮的问题。
+• 主页新增了带有韩服和韩国国旗的 2027 年新年祝福。</description><enclosure url="https://github.com/J4ckLee56/gr-dock-releases/releases/download/v1.0.2/GR-Dock-1.0.2-macOS.zip" length="15647618" type="application/octet-stream" sparkle:edSignature="urKWGiaLW1ZYPNieqv2nAF2nBwRAUMUVxQ+neQc65vBOblkpPt8J9jXzmY/ylYNLOFRirYn2CTwdZOUw1BZaCA=="></enclosure></item><item><title>무선 자동 연결 개선과 4개 언어 지원</title><pubDate>Mon, 28 Dec 2026 14:29:56 GMT</pubDate><sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.0.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text" xml:lang="ko">• 카메라 Wi-Fi 자동 연결에서 위치 권한을 기다리며 멈추던 문제를 수정했습니다.
 • USB와 SD 카드 연결 화면을 통일하고 GR IV 등록 절차를 간소화했습니다.
 • 홈 왼쪽 아래에서 업데이트 내역을 확인하고 설치할 수 있습니다.
 • 홈 오른쪽 아래의 국기를 눌러 한국어, 영어, 일본어, 중국어 간체를 선택할 수 있습니다.</description><description sparkle:format="plain-text" xml:lang="en">• Fixed a stall while waiting for location access during automatic camera Wi-Fi connection.
@@ -13,6 +37,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 • 统一 USB 和 SD 卡连接界面，简化 GR IV 配对流程。
 • 点按主页左下角的版本号可查看并安装更新。
 • 点按主页右下角的国旗可切换韩语、英语、日语和简体中文。</description><enclosure url="https://github.com/J4ckLee56/gr-dock-releases/releases/download/v1.0.1/GR-Dock-1.0.1-macOS.zip" length="15584800" type="application/octet-stream" sparkle:edSignature="ELA3MLbIjoTvFSDpznqoE0JzMV0b+LARZDG6ayrdxh4vgr61U1fEoX8bof794bmsh+Wnb7SxaIl4bfBItaWDDg=="></enclosure></item><item><title>GR Dock 정식 출시 · Apple 공증</title><pubDate>Mon, 28 Dec 2026 12:56:20 GMT</pubDate><sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.0.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">GR III·IIIx·IV의 사진과 동영상을 무선, USB 또는 SD 카드로 열어 보세요. 촬영일, 화상 컨트롤, 크롭별로 모아 보고 필요한 원본만 가져올 수 있습니다. 이번 배포판은 Developer ID로 서명하고 Apple 공증을 받았습니다. 기존 1.0.0 사용자는 GR Dock 메뉴에서 ‘업데이트 확인…’을 눌러 빌드 2를 설치할 수 있습니다.</description><enclosure url="https://github.com/J4ckLee56/gr-dock-releases/releases/download/v1.0.0/GR-Dock-1.0.0-macOS.zip" length="15482418" type="application/octet-stream" sparkle:edSignature="eiNyHuHEe9o2W1AjBplm7y69hZUaYJdFFg81zPlK5t1jIEfWMl+NDvkXqapxJfWXodNx+ba4EiBCDs+UTNTFCQ=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: 4/AzKUorv3Hfsco0iHkIfE0DlIFf9vhuD7ru2rNz9HGpXMTzBunKqu1gfwuN2/T6HbUTJ90B8X28gbLXhqGGDw==
-length: 3831
+edSignature: zMdUU+hJxS7Jsd/eWXp7ovS3ua6gt4SNdI0CVH9706uXzW1OOADb9GwH4StifssCei/yYbNqUAhZZZGS3lNdBQ==
+length: 8296
 -->
